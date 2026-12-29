@@ -25,6 +25,7 @@ services:
     build: ./backend
     environment:
       - SERVER_PORT=4000
+      - PEPPER_SECRET=${PEPPER_SECRET}
       - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/${POSTGRES_DB}
       - SPRING_DATASOURCE_USERNAME=${DB_USER}
       - SPRING_DATASOURCE_PASSWORD=${DB_PASSWORD}
